@@ -13,6 +13,12 @@
 **Follow the steps below to set up and run the project locally.**
 ****
 
+Create your local settings file, then set your own `SECRET_KEY` in it:
+
+```
+cp .env.example .env
+```
+
 Start the Docker containers:
 
 ```
